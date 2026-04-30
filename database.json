@@ -1,0 +1,69 @@
+{
+  "courses": [
+    {
+      "course_id": "AIM 5001",
+      "name": "Data Acquisation and Management",
+      "prerequisites": [],
+      "major": "CS"
+    },
+    {
+      "course_id": "AIM 5002",
+      "name": "Computational Statistics and probability",
+      "prerequisites": [],
+      "major": "CS"
+    },
+    {
+      "course_id": "COM 5000",
+      "name": "Introduction to Programming",
+      "prerequisites": [],
+      "major": "CS"
+    },
+    {
+      "course_id": "COM 5001",
+      "name": "Computer Science Math 1",
+      "prerequisites": [],
+      "major": "CS"
+    },
+    {
+      "course_id": "AIM 5006",
+      "name": "Artificial Intelligence",
+      "prerequisites": [
+        "AIM 5001",
+        "AIM 5002"
+      ],
+      "major": "CS"
+    }
+  ],
+  "students": [
+    {
+      "student_id": "enock",
+      "password_hash": "63ec3386b522021710fda5a5fc4b7e5da71c1258d18e8ed0e1f8535131ab2cd4",
+      "salt": "0f19f62f3e200a948397575d03e26428",
+      "completed_courses": [],
+      "major": "CS"
+    },
+    {
+      "student_id": "faith",
+      "password_hash": "27803e577e9e5c9a7ed7be94477869664935101e145f516d183ebd738b8a73d4",
+      "salt": "95e3f98fd28be4d055a819f44e0c65d2",
+      "completed_courses": [
+        "AIM 5001",
+        "AIM 5002",
+        "AIM 5006"
+      ],
+      "major": "CS"
+    }
+  ],
+  "admins": [
+    {
+      "username": "admin",
+      "password_hash": "dfaace349250b5591f1bfcd3367479da6d617a58b5b6a1f16857453ab361f3b7",
+      "salt": "51a65b96e6fb5d35e2aafbab25cfd7d7"
+    },
+    {
+      "username": "faith",
+      "password_hash": "386133bfc02dd228301af8d55c34389a3a956ed9b41a895f99f61242db669eee",
+      "salt": "0cb26835070a520dfba6351fe3a7650c"
+    }
+  ]
+}
